@@ -1,0 +1,7 @@
+<resources>
+<string name="media">صوت الوسائط</string><string name="mic">الميكروفون</string><string name="both">الاثنان</string>
+<string name="start">بدء</string><string name="stop">إيقاف</string><string name="listening">جارٍ الاستماع</string>
+
+<string name="reset">استعادة الافتراضي</string>
+<string name="consent">تأكد من موافقة الحاضرين. العينة تبقى في الذاكرة ولا تُحفظ.</string><string name="error">تعذّر الالتقاط أو رُفض الإذن</string>
+</resources>

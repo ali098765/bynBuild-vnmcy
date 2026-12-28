@@ -1,0 +1,7 @@
+<resources>
+<string name="media">Media</string><string name="mic">Microphone</string><string name="both">Both</string>
+<string name="start">Start</string><string name="stop">Stop</string><string name="listening">Listening</string>
+
+<string name="reset">Reset defaults</string>
+<string name="consent">Get consent from those present. The sample stays in memory and is not saved.</string><string name="error">Capture failed or permission denied</string>
+</resources>

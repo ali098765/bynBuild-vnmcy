@@ -1,0 +1,10 @@
+<resources>
+<string name="clear">مسح</string>
+<string name="overlay_click_through_off">إيقاف تمرير اللمس</string>
+<string name="overlay_close">إغلاق</string>
+<string name="overlay_mode_both">كلاهما</string>
+<string name="overlay_mode_original">الأصل</string>
+<string name="overlay_mode_translation">ترجمة</string>
+<string name="pause">إيقاف مؤقت</string>
+<string name="status_connecting">جاري الاتصال…</string>
+</resources>
